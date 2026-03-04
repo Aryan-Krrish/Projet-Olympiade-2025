@@ -12,7 +12,7 @@
 - **Gaz** : MQ2 détecte CO/méthane (ventilation d'urgence)  
 - **Interface web** : monitoring smartphone (IP local)
 
-**🏆 Projet primé Olympiades 2025**
+**🏆 Projet primé Olympiades 2025** 
 
 ---
 
@@ -31,6 +31,7 @@ Pulvérisateur/relais (pin 5)
 
 Alim stable 12V (actionneurs)
 
+
 ---
 
 ## 📚 **Bibliothèques Arduino**
@@ -39,7 +40,6 @@ WiFiEsp.h (WiFi shield)
 dht.h (DHT11)
 
 SoftwareSerial(natif)
-
 
 ---
 
@@ -52,8 +52,8 @@ ESP8266 intégré → Drivers CH340 standards Arduino
 ## 🚀 **Installation**
 1. **Branche** DHT11, MQ2, actionneurs  
 2. **WiFi** : `ssid="Redmi 13C"`, `pass="Sti2d2021/"`  
-3. **Upload** → Note IP Serial  
-4. **Navigateur** : `http://192.168.x.x` (rafraîchit 20s)
+3. **Upload** → **Notez l'IP dans Serial Monitor**  
+4. **Navigateur** : `http://IP_AFFICHÉE` (rafraîchit 20s)
 
 ---
 
@@ -62,7 +62,8 @@ ESP8266 intégré → Drivers CH340 standards Arduino
 💧 Humidité : 45.2% (vert 40-50%)
 ☁️ Qualité air : 245 ppm (vert <300, rouge danger)
 
-**Accès** : IP Arduino (ex: 192.168.1.105)
+
+**Accès** : IP Arduino (visible Serial Monitor)
 
 ---
 
@@ -73,6 +74,7 @@ Hum <40% → 💦 Pulvérisateur ON
 Hum >50% → 🌀 Ventilation déshumidification
 MQ2 >300ppm → 🚨 Ventilation urgence gaz
 
+
 ---
 
 ## 📊 **Sortie Serial**
@@ -80,7 +82,8 @@ MQ2 >300ppm → 🚨 Ventilation urgence gaz
 🌀 Ventilation activée pour refroidissement !
 💦 Pulvérisation activée !
 🚨 Alerte ! Qualité de l'air dégradée
-IP Address: 192.168.1.105
+IP Address: [VOTRE_IP]
+
 
 ---
 
